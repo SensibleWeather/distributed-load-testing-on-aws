@@ -1,0 +1,11 @@
+#!/bin/bash
+set -e
+
+REAL_K6="${REAL_K6:-/root/k6.real}"
+
+if [ -n "$K6_OUT" ] && [ "$1" = "run" ]; then
+  echo "k6 shim adding output: $K6_OUT" >&2
+  exec "$REAL_K6" "$@" --out "$K6_OUT"
+fi
+
+exec "$REAL_K6" "$@"
