@@ -34,7 +34,7 @@
     "@aws-solutions-constructs/aws-eventbridge-lambda": "^2.100.1",
     "@aws-solutions-constructs/aws-lambda-sqs-lambda": "^2.100.1",
     "@types/aws-lambda": "^8.10.143",
-    "axios": "^1.13.5",
+    "axios": "^1.18.0",
     "esbuild": "^0.28.1",
     "constructs": "^10.5.1"
   },
