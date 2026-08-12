@@ -13,7 +13,7 @@
     "test": "jest --coverage --silent"
   },
   "dependencies": {
-    "nanoid": "^3.1.25",
+    "nanoid": "^3.3.17",
     "axios": "^1.13.5"
   },
   "devDependencies": {
